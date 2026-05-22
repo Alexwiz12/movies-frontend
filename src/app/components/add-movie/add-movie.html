@@ -1,0 +1,27 @@
+<h2>Agregar película</h2>
+
+<form (ngSubmit)="saveMovie()">
+
+  <label>Título:</label>
+  <br>
+  <input type="text" [(ngModel)]="movie.title" name="title">
+
+  <br><br>
+
+<label>Sinopsis:</label>
+  <br>
+<input type="text" [(ngModel)]="movie.synopsis" name="synopsis">
+
+  <br><br>
+
+  <label>Año:</label>
+  <br>
+  <input type="text" [(ngModel)]="movie.year" name="year">
+
+  <br><br>
+
+  <button type="submit">
+    Guardar película
+  </button>
+
+</form>

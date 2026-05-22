@@ -1,0 +1,27 @@
+<h2>Editar película</h2>
+
+<form (ngSubmit)="updateMovie()">
+
+  <label>Título:</label>
+  <br>
+  <input type="text" [(ngModel)]="movie.title" name="title">
+
+  <br><br>
+
+  <label>Synopsis:</label>
+  <br>
+  <input type="text" [(ngModel)]="movie.synopsis" name="synopsis">
+
+  <br><br>
+
+  <label>Año:</label>
+  <br>
+  <input type="text" [(ngModel)]="movie.year" name="year">
+
+  <br><br>
+
+  <button type="submit">
+    Actualizar película
+  </button>
+
+</form>

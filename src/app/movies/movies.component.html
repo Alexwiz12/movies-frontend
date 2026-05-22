@@ -1,0 +1,47 @@
+<h2>Lista de películas</h2>
+
+<a routerLink="/add">
+  <button>Agregar película</button>
+</a>
+
+<br><br>
+
+<table border="1">
+
+  <tr>
+    <th>ID</th>
+    <th>Título</th>
+    <th>Sinopsis</th>
+    <th>Año</th>
+    <th>Acciones</th>
+  </tr>
+
+  <tr *ngFor="let movie of movies">
+
+    <td>{{ movie.id }}</td>
+
+    <td>{{ movie.title }}</td>
+
+    <td>{{ movie.synopsis }}</td>
+
+    <td>{{ movie.year }}</td>
+
+    <td>
+
+      <a [routerLink]="['/movie', movie.id]">
+        <button>Detalle</button>
+      </a>
+
+      <a [routerLink]="['/edit', movie.id]">
+        <button>Editar</button>
+      </a>
+
+      <button (click)="deleteMovie(movie.id)">
+        Eliminar
+      </button>
+
+    </td>
+
+  </tr>
+
+</table>
